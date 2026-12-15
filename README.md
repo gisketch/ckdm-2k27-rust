@@ -4,7 +4,7 @@ A home above the clouds: a cozy sky-settlement game for friends, built on Horizo
 
 ## Play
 
-1. Open [Releases](../../releases/latest) and download `CKDM-Setup-windows-x64.zip`.
+1. Open [Releases](../../releases/latest) and download `CKDM-windows-x64.zip`.
 2. Unzip it anywhere and run `CKDM.exe`.
 3. Press **Install**, then **Play**. When a new version is out, the button says **Update**.
 
